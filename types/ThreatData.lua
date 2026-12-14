@@ -1,0 +1,22 @@
+---@meta
+
+---Observed data for a pending spell or other effect. The available fields depend on the source event.
+---@class ThreatData
+---@field ability? userdata Ability that produced the effect.
+---@field entity? userdata Associated entity.
+---@field type? any Threat category used by the handler.
+---@field name? string Internal name used by the rule.
+---@field start_time? number Time at which tracking began.
+---@field time? number Timing value associated with the event.
+---@field position? Vector Observed world position.
+---@field start_position? Vector Origin of the effect.
+---@field end_position? Vector Destination or end of the effect.
+---@field target? userdata Intended target, if applicable.
+---@field velocity? Vector Observed velocity vector.
+---@field speed? number Travel speed.
+---@field distance? number Travel distance.
+---@field cast_point? number Delay before the ability takes effect.
+---@field projectile? any Associated projectile record.
+---@field cp_2? Vector Particle control point 2.
+---@field cp_5? Vector Particle control point 5.
+local ThreatData = {}
